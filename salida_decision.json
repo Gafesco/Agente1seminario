@@ -1,0 +1,131 @@
+{
+  "tipo_respuesta": "estrategica",
+  "resumen": "Estrategia para mantener la competitividad en 5 años basada en innovación, adaptación al mercado y gestión del talento.",
+  "recomendacion": "Adoptar una estrategia tridimensional que priorice la innovación continua, la adaptación ágil al mercado y el desarrollo del talento.",
+  "siguiente_paso": "Realizar un análisis exhaustivo del mercado y de las capacidades internas para definir las acciones concretas de cada fase.",
+  "factores_clave": [
+    "Innovación tecnológica",
+    "Adaptación al mercado",
+    "Gestión del talento",
+    "Estrategia de alianzas",
+    "Gestión de riesgos"
+  ],
+  "evidencia_o_supuestos": [
+    "Disponibilidad de recursos financieros",
+    "Capacidad de atracción y retención de talento",
+    "Evolución de la tecnología",
+    "Cambios en la demanda del mercado",
+    "Competencia en el sector"
+  ],
+  "escenarios": [
+    {
+      "nombre": "Esc. 1: Crecimiento sostenido",
+      "supuestos": [
+        "Alta demanda del mercado",
+        "Innovación constante"
+      ],
+      "riesgos": [
+        "Competencia agresiva",
+        "Cambios regulatorios"
+      ],
+      "indicadores": [
+        "Crecimiento de ingresos",
+        "Participación en el mercado"
+      ]
+    },
+    {
+      "nombre": "Esc. 2: Mercado en contracción",
+      "supuestos": [
+        "Disminución de la demanda",
+        "Mayor competencia"
+      ],
+      "riesgos": [
+        "Pérdidas financieras",
+        "Reducción de la plantilla"
+      ],
+      "indicadores": [
+        "Rentabilidad",
+        "Eficiencia operativa"
+      ]
+    },
+    {
+      "nombre": "Esc. 3: Disrupción tecnológica",
+      "supuestos": [
+        "Aparición de nuevas tecnologías",
+        "Cambios en los modelos de negocio"
+      ],
+      "riesgos": [
+        "Obsolescencia de productos",
+        "Pérdida de competitividad"
+      ],
+      "indicadores": [
+        "Adaptabilidad",
+        "Capacidad de innovación"
+      ]
+    }
+  ],
+  "hoja_ruta": [
+    {
+      "fase": "T0-3m",
+      "acciones": [
+        "Análisis del mercado y competencia",
+        "Definición de la estrategia a 5 años",
+        "Plan de innovación"
+      ],
+      "metas": [
+        "Diagnóstico completo",
+        "Estrategia definida",
+        "Primeros proyectos de innovación"
+      ]
+    },
+    {
+      "fase": "T3-6m",
+      "acciones": [
+        "Implementación de la estrategia",
+        "Desarrollo de nuevos productos/servicios",
+        "Formación del personal"
+      ],
+      "metas": [
+        "Implementación de acciones clave",
+        "Lanzamiento de nuevos productos/servicios",
+        "Mejora de las habilidades del personal"
+      ]
+    },
+    {
+      "fase": "T6-12m",
+      "acciones": [
+        "Monitorización de resultados",
+        "Adaptación de la estrategia",
+        "Búsqueda de nuevas alianzas"
+      ],
+      "metas": [
+        "Resultados positivos",
+        "Adaptación a las nuevas circunstancias",
+        "Nuevas alianzas estratégicas"
+      ]
+    }
+  ],
+  "principios": [
+    "Innovación",
+    "Adaptabilidad",
+    "Colaboración",
+    "Excelencia"
+  ],
+  "faltante_datos": [
+    "Datos específicos de la empresa",
+    "Análisis de mercado detallado",
+    "Información sobre la competencia"
+  ],
+  "sesgos_posibles": [
+    "Sesgo de confirmación",
+    "Sesgo de anclaje",
+    "Sesgo de disponibilidad"
+  ],
+  "riesgos": [
+    "Cambios en el mercado",
+    "Competencia",
+    "Riesgos tecnológicos"
+  ],
+  "incertidumbre": 0.7,
+  "requerir_revision_humana": true
+}
